@@ -1,1 +1,0 @@
-# La-ilaha-illallohning-shartlari
